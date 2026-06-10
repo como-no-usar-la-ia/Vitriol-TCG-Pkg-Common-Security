@@ -1,0 +1,10 @@
+variables:
+  PACKAGE_NAME: mtcg-common-security
+  PYTHON_VERSION: "3.12"
+  # Servicios que dependen de mtcg-common-security
+  DOWNSTREAM_SERVICES: "auth bff social"
+
+include:
+  - project: '$CI_PROJECT_NAMESPACE/ci-templates'
+    file: '/templates/package.yml'
+    ref: master
